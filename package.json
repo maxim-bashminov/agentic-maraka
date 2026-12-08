@@ -1,0 +1,42 @@
+{
+    "name": "agentic-project-1",
+    "version": "0.1.0",
+    "private": true,
+    "scripts": {
+        "dev": "next dev",
+        "build": "next build",
+        "start": "next start",
+        "lint": "eslint",
+        "contract:emit": "prisma contract emit"
+    },
+    "dependencies": {
+        "@clerk/nextjs": "^7.12.3",
+        "@prisma/orm-family-sql": "^8.0.0-rc.28",
+        "@prisma/orm-framework": "^8.0.0-rc.28",
+        "@prisma/orm-postgres": "^8.0.0-rc.28",
+        "@prisma/orm-target-postgres": "^8.0.0-rc.28",
+        "@prisma/orm-toolchain": "^8.0.0-rc.28",
+        "@stripe/react-stripe-js": "^8.0.0",
+        "@stripe/stripe-js": "^10.5.0",
+        "@types/pg": "^8.23.1",
+        "dotenv": "^18.0.10",
+        "next": "16.5.0",
+        "pg": "^8.23.1",
+        "react": "19.3.1",
+        "react-dom": "19.3.1",
+        "stripe": "^23.3.0",
+        "temporal-polyfill": "^1.0.9"
+    },
+    "devDependencies": {
+        "@stylistic/eslint-plugin": "^6.0.1",
+        "@tailwindcss/turbopack": "4.3.3",
+        "@types/node": "^20",
+        "@types/react": "^19",
+        "@types/react-dom": "^19",
+        "eslint": "^10",
+        "eslint-config-next": "16.5.0",
+        "prisma": "^8.0.0-rc.40",
+        "tailwindcss": "4.3.3",
+        "typescript": "^5"
+    }
+}

@@ -1,0 +1,16 @@
+root = true
+
+[*]
+indent_style = space
+indent_size = 4
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+# Generated files keep whatever their generator writes.
+[{package-lock.json,src/prisma/contract.*}]
+indent_size = unset
+
+# Prisma's formatter always uses 2 spaces.
+[*.prisma]
+indent_size = 2
